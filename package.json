@@ -33,7 +33,7 @@
     "@fontsource/host-grotesk": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "@fontsource/kanit": "^5.3.1",
-    "@fontsource/space-grotesk": "^5.3.1",
+    "@fontsource/space-grotesk": "^6.0.1",
     "@fontsource/vt323": "^5.3.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
